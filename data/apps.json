@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:57:09.720Z",
+  "generated": "2026-12-09T20:17:45.119Z",
   "owner": "Alex-Matulay",
   "apps": [
     {
@@ -15,7 +15,7 @@
         "url": "https://alex-matulay.github.io/chess-pulse/data/news.json",
         "field": "updated"
       },
-      "pushedAt": "2026-12-08T11:34:46Z",
+      "pushedAt": "2026-12-09T07:34:09Z",
       "description": "Daily-updated chess news site on GitHub Pages",
       "thumb": "assets/thumbs/chess-pulse.webp"
     },
@@ -41,7 +41,7 @@
         "url": "https://alex-matulay.github.io/volume-scanner/intraday.json",
         "field": "generated_ms"
       },
-      "pushedAt": "2026-12-08T17:56:37Z",
+      "pushedAt": "2026-12-09T20:10:12Z",
       "description": "",
       "thumb": "assets/thumbs/volume-scanner.webp"
     },
