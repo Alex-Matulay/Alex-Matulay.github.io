@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T21:50:27.076Z",
+  "generated": "2026-12-13T21:07:40.732Z",
   "owner": "Alex-Matulay",
   "apps": [
     {
@@ -15,7 +15,7 @@
         "url": "https://alex-matulay.github.io/chess-pulse/data/news.json",
         "field": "updated"
       },
-      "pushedAt": "2026-12-12T15:17:35Z",
+      "pushedAt": "2026-12-13T06:11:49Z",
       "description": "Daily-updated chess news site on GitHub Pages",
       "thumb": "assets/thumbs/chess-pulse.webp"
     },
