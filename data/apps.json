@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:07:40.732Z",
+  "generated": "2026-12-15T01:02:44.050Z",
   "owner": "Alex-Matulay",
   "apps": [
     {
@@ -15,7 +15,7 @@
         "url": "https://alex-matulay.github.io/chess-pulse/data/news.json",
         "field": "updated"
       },
-      "pushedAt": "2026-12-13T06:11:49Z",
+      "pushedAt": "2026-12-14T10:24:35Z",
       "description": "Daily-updated chess news site on GitHub Pages",
       "thumb": "assets/thumbs/chess-pulse.webp"
     },
@@ -41,7 +41,7 @@
         "url": "https://alex-matulay.github.io/volume-scanner/intraday.json",
         "field": "generated_ms"
       },
-      "pushedAt": "2026-12-12T11:38:11Z",
+      "pushedAt": "2026-12-14T20:56:10Z",
       "description": "",
       "thumb": "assets/thumbs/volume-scanner.webp"
     },
@@ -58,7 +58,7 @@
         "url": "https://alex-matulay.github.io/movie-night-picker/data/titles.json",
         "field": "updated"
       },
-      "pushedAt": "2026-12-07T18:38:54Z",
+      "pushedAt": "2026-12-15T00:46:58Z",
       "description": "Quiz-based movie & series picker for couples who can't decide what to watch. Catalog auto-updates weekly.",
       "thumb": "assets/thumbs/movie-night-picker.webp"
     },
